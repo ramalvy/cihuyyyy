@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selamat malam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eb83cc;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            
+        }
+        .card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px 15px 0 0;
+        }
+        .card h1 {
+            color: #e45eb7;
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+        .card p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #d53a47;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+        } 
+        .button:hover {
+            background-color: #b3303b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>good night sayang</h1>
+        <p>
+            sayangku, akhirny kamu udah pulang, gimana rasany? seneng kan bisa ketawa ketawa, ngilangin 
+            penat, dan ngabisin waktu bareng temen temenmu? aku ikut lega dan bahagia klo kamu bisa sedikit lebih 
+            ringan hatiny. walaupun aku ngga ada di sana, aku ngerasa deket sama kamu lewat cerita cerita yang 
+            nanti pasti bakal kamu bagi ke aku. aku udah ngga sabar denger semua keseruanmu, siapa aja yang bikin 
+            kamu ketawa, apa yang bikin kamu seneng, sampai hal hal kecil yang biasanya cuma kamu ceritain ke aku.
+            aku cuma pengen kamu tau, meski kamu tadi sibuk main, di sini aku tetap mikirin kamu. bukan berarti aku 
+            posesif atau ngga rela, tapi lebih ke rasa sayang yang bikin aku kangen tiap detik. jadi waktu kamu 
+            pulang, rasany kaya ada sesuatu yang akhirny balik lagi ke tempatny: hatiku lengkap karena kamu udah 
+            kembali. sekarang istirahat ya, cintaku. jangan terlalu cape, jangan lupa makan dan minum yang cukup. 
+            aku selalu ada buat kamu, buat dengerin semua ceritamu, nemenin kamu kapan pun kamu butuh. aku sayang 
+            banget sama kamu
+    </div>
+<audio autoplay loop>
+    <source src="audio/aaa.mp3" type=" audio/mpeg" />
+  </audio>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.querySelector("audio");
+      const userInteraction = () => {
+        audio.play();
+        document.removeEventListener("click", userInteraction);
+      };
+      document.addEventListener("click", userInteraction);
+    });
+  </script>
+</body>
+</html> 
